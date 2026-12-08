@@ -2,7 +2,7 @@
 
 **Specialist System Engineer · VMware vExpert · Double VCP (DCV & CMA)** · Bonn, Germany
 
-I design, automate and operate enterprise virtualization platforms. I have 14+ years of experience with **VMware vSphere**, the **Aria / vRealize Suite**, **Proxmox VE**, **Ceph** and **Linux**. Today I'm the technical lead for VMware infrastructure serving enterprise customers. I mentor a team of six engineers and build strategies for migrating from VMware to Proxmox.
+I design, automate and operate enterprise virtualization platforms. I have 14+ years of experience with **VMware vSphere**, the **Aria / vRealize Suite**, **Proxmox VE**, **Ceph** and **Linux**. I've operated environments of up to **~300 ESXi hosts and ~5,000 VMs**, including business-critical SAP HANA workloads. Today I'm the technical lead for VMware infrastructure serving enterprise customers. I mentor a team of six engineers and build strategies for migrating from VMware to Proxmox.
 
 ### 🔧 What I work on
 
